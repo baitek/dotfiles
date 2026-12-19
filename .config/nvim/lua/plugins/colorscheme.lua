@@ -8,8 +8,8 @@ return {
       transparent = false,
       styles = {
         sidebars = "dark",
-        floats = "dark",
-      },
-    },
-  },
+        floats = "dark"
+      }
+    }
+  }
 }

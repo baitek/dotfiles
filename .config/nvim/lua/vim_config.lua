@@ -21,7 +21,7 @@ o.swapfile = false
 vim.diagnostic.config({
   float = { border = 'rounded', source = 'if_many' },
   severity_sort = true,
-  virtual_text = { spacing = 2, source = 'if_many' },
+  virtual_text = { spacing = 2, source = 'if_many' }
 })
 
 vim.cmd.colorscheme("tokyonight")
