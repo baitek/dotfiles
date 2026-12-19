@@ -5,7 +5,7 @@
 Window manager: [Sway](https://github.com/swaywm/sway)  
 Terminal: [WezTerm](https://github.com/wez/wezterm)  
 Shell: [Zsh](https://www.zsh.org/) + [Oh My Zsh!](https://ohmyz.sh/)  
-Editors: [NeoVim](https://github.com/neovim/neovim) and [Visual Studio Code](https://code.visualstudio.com/)
+Editors: [NeoVim](https://github.com/neovim/neovim) and [Visual Studio Code](https://code.visualstudio.com/)  
 Terminal multiplexer: [herdr](https://herdr.dev)
 
 ## Setup
@@ -48,7 +48,7 @@ sudo apt install sway swaylock swayidle grim wofi ripgrep fd-find wdisplays \
 This leaves following to install:
 
 - [Neovim](https://neovim.io/) - AppImage
-- [Visual Studio Code](https://code.visualstudio.com/) - `.deb` package`
+- [Visual Studio Code](https://code.visualstudio.com/) - `.deb` package
 - [WezTerm terminal](https://wezfurlong.org/wezterm/) - AppImage
 - [Obsidian](https://obsidian.md/) - Snap
 - [Oh My Zsh! framework](https://ohmyz.sh/) - install with specified path to

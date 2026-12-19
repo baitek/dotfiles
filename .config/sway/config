@@ -210,9 +210,8 @@ exec --no-startup-id /usr/libexec/xdg-desktop-portal -r
 bindsym $mod+e exec dunstctl history-pop
 bindsym $mod+w exec dunstctl close-all
 
-# Voxtype text-to-speech
-bindsym $mod+x exec voxtype record start
-bindsym --release $mod+x exec voxtype record stop
+# Voxtype voice-to-text
+bindsym $mod+x exec voxtype record toggle
 
 # Clipboard history
 bindsym $mod+v exec cliphist list | wofi -d | cliphist decode | wl-copy

@@ -1,0 +1,8 @@
+[Unit]
+Description=Watch for the Redragon H848 headset being plugged in
+
+[Path]
+PathChanged=/dev/snd
+
+[Install]
+WantedBy=default.target

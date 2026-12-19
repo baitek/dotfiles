@@ -1,0 +1,9 @@
+[Unit]
+Description=Set the Redragon H848 headset hardware volume to maximum
+
+[Service]
+Type=oneshot
+ExecStart=%h/.scripts/h848-volume-pin.sh
+
+[Install]
+WantedBy=default.target
